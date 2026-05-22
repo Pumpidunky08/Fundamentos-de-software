@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+
+<VBox alignment="CENTER" spacing="15" style="-fx-padding: 30px; -fx-background-color: #2c3e50; -fx-font-family: 'Segoe UI', sans-serif;" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1">
+    <Label text="Publicar un Libro" style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: white;" />
+    
+    <VBox spacing="5" alignment="CENTER_LEFT">
+        <Label text="Título" style="-fx-text-fill: #bdc3c7; -fx-font-weight: bold;"/>
+        <TextField fx:id="txtTitulo" promptText="Ingrese el título del libro" style="-fx-background-radius: 5px; -fx-padding: 8px;"/>
+    </VBox>
+
+    <VBox spacing="5" alignment="CENTER_LEFT">
+        <Label text="Autor" style="-fx-text-fill: #bdc3c7; -fx-font-weight: bold;"/>
+        <TextField fx:id="txtAutor" promptText="Ingrese el autor" style="-fx-background-radius: 5px; -fx-padding: 8px;"/>
+    </VBox>
+
+    <VBox spacing="5" alignment="CENTER_LEFT">
+        <Label text="Categoría" style="-fx-text-fill: #bdc3c7; -fx-font-weight: bold;"/>
+        <ComboBox fx:id="cmbCategoria" prefWidth="340" style="-fx-background-radius: 5px; -fx-padding: 3px;"/>
+    </VBox>
+
+    <VBox spacing="5" alignment="CENTER_LEFT">
+        <Label text="Precio ($)" style="-fx-text-fill: #bdc3c7; -fx-font-weight: bold;"/>
+        <TextField fx:id="txtPrecio" promptText="0.00" style="-fx-background-radius: 5px; -fx-padding: 8px;"/>
+    </VBox>
+
+    <VBox spacing="5" alignment="CENTER_LEFT">
+        <Label text="Archivo PDF" style="-fx-text-fill: #bdc3c7; -fx-font-weight: bold;"/>
+        <HBox spacing="10">
+            <Button fx:id="btnSeleccionarPdf" text="Seleccionar archivo" style="-fx-background-color: #7f8c8d; -fx-text-fill: white; -fx-font-weight: bold; -fx-cursor: hand; -fx-background-radius: 5px;"/>
+            <Label fx:id="lblNombreArchivo" text="Ningún archivo seleccionado" style="-fx-text-fill: #ecf0f1; -fx-alignment: center-left;"/>
+        </HBox>
+    </VBox>
+
+    <Label fx:id="lblMensaje" text="" style="-fx-text-fill: #fca5a5; -fx-font-size: 12px;" visible="false" managed="false"/>
+
+    <Button fx:id="btnPublicar" text="Publicar Libro" style="-fx-background-color: #2ecc71; -fx-text-fill: white; -fx-font-size: 16px; -fx-font-weight: bold; -fx-padding: 10px 30px; -fx-background-radius: 20px; -fx-cursor: hand; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 5, 0, 0, 2);"/>
+</VBox>
